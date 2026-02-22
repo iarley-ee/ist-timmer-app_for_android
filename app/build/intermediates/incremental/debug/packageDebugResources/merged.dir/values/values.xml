@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#000000</color>
+    <color name="buttonGray">#CCCCCC</color>
+    <color name="buttonGreen">#4CAF50</color>
+    <color name="colorAccent">#4CAF50</color>
+    <color name="colorPrimary">#1B3A5C</color>
+    <color name="colorPrimaryDark">#0F2438</color>
+    <color name="colorStatusInitialize">#5A9DBB</color>
+    <color name="colorStatusPaused">#FF6B6B</color>
+    <color name="colorStatusResult">#7C8C8E</color>
+    <color name="colorTimerActive">#2E7D8E</color>
+    <color name="colorTimerExpired">#E63946</color>
+    <color name="colorTimerReady">#4CAF50</color>
+    <color name="gray_dark">#666666</color>
+    <color name="gray_light">#F5F5F5</color>
+    <color name="gray_medium">#999999</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Testes Rápidos IST</string>
+    <string name="button_add">ADICIONAR</string>
+    <string name="button_add_test">+</string>
+    <string name="button_cancel">CANCELAR</string>
+    <string name="button_delete">Deletar</string>
+    <string name="button_pause">Pausar</string>
+    <string name="button_reset">Resetar</string>
+    <string name="button_start">Iniciar</string>
+    <string name="button_start_test">INICIAR TESTE</string>
+    <string name="label_patient_name">Nome de Paciente</string>
+    <string name="label_test_duration">Tempo de Teste (minutos)</string>
+    <string name="label_test_type">Tipo de Teste</string>
+    <string name="status_initialize">Iniciar</string>
+    <string name="status_paused">Pausado</string>
+    <string name="status_ready">PRONTO PARA LEITURA</string>
+    <string name="status_result">Resultado</string>
+    <string name="status_running">EM ANDAMENTO</string>
+    <string name="status_time_expired">TEMPO ESGOTADO</string>
+    <string name="test_hepatite">HEPATITE</string>
+    <string name="test_hiv">HIV</string>
+    <string name="test_sifilis">SÍFILIS</string>
+    <string name="title_add_test">Adicionar Novo Teste</string>
+    <string name="title_main">Testes Rápidos IST</string>
+    <style name="AppTheme" parent="Theme.Material3.Light">
+        
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        
+        
+        <item name="android:statusBarColor">@color/colorPrimaryDark</item>
+        
+        
+        <item name="android:textColorPrimary">@color/colorPrimary</item>
+        <item name="android:textColorSecondary">@color/gray_dark</item>
+    </style>
+    <style name="ButtonPrimary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="backgroundTint">@color/colorAccent</item>
+    </style>
+    <style name="ButtonSecondary" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/gray_dark</item>
+        <item name="backgroundTint">@color/buttonGray</item>
+    </style>
+    <style name="EditTextStyle" parent="Widget.AppCompat.EditText">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textColorHint">@color/gray_medium</item>
+        <item name="android:background">@drawable/edit_text_background</item>
+        <item name="android:padding">12dp</item>
+    </style>
+</resources>

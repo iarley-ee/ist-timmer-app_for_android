@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Testes Rápidos IST</string>
+    
+    <!-- Telas e Títulos -->
+    <string name="title_main">Testes Rápidos IST</string>
+    <string name="title_add_test">Adicionar Novo Teste</string>
+    
+    <!-- Labels de Formulário -->
+    <string name="label_patient_name">Nome de Paciente</string>
+    <string name="label_test_type">Tipo de Teste</string>
+    <string name="label_test_duration">Tempo de Teste (minutos)</string>
+    
+    <!-- Tipos de Teste -->
+    <string name="test_hiv">HIV</string>
+    <string name="test_hepatite">HEPATITE</string>
+    <string name="test_sifilis">SÍFILIS</string>
+    
+    <!-- Status -->
+    <string name="status_time_expired">TEMPO ESGOTADO</string>
+    <string name="status_running">EM ANDAMENTO</string>
+    <string name="status_ready">PRONTO PARA LEITURA</string>
+    <string name="status_initialize">Iniciar</string>
+    <string name="status_paused">Pausado</string>
+    <string name="status_result">Resultado</string>
+    
+    <!-- Botões -->
+    <string name="button_start_test">INICIAR TESTE</string>
+    <string name="button_cancel">CANCELAR</string>
+    <string name="button_add">ADICIONAR</string>
+    <string name="button_start">Iniciar</string>
+    <string name="button_pause">Pausar</string>
+    <string name="button_reset">Resetar</string>
+    <string name="button_delete">Deletar</string>
+    <string name="button_add_test">+</string>
+</resources>

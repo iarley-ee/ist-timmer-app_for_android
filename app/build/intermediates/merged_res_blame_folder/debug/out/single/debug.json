@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.nursestimer.app-merged_res-35:/layout_activity_main.xml.flat",
+        "source": "com.example.nursestimer.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\layout_dialog_add_template.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\layout\\dialog_add_template.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\layout_template_item.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\layout\\template_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\raw_notification_sound.mp3.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\raw\\notification_sound.mp3"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\drawable_time_circle.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\drawable\\time_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\layout_dialog_start_timer.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\layout\\dialog_start_timer.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\drawable_edit_text_background.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\drawable\\edit_text_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\drawable_dialog_background.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\drawable\\dialog_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\layout_timer_item.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\layout\\timer_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-merged_res-35:\\drawable_chip_background.xml.flat",
+        "source": "C:\\Users\\iarle\\.gradle\\daemon\\8.7\\com.example.nursestimer.app-main-37:\\drawable\\chip_background.xml"
+    }
+]
