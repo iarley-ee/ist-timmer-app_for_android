@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.Button;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -20,6 +21,9 @@ import java.lang.String;
 public final class TimerItemBinding implements ViewBinding {
   @NonNull
   private final CardView rootView;
+
+  @NonNull
+  public final ImageButton buttonCloseTimer;
 
   @NonNull
   public final Button buttonReset;
@@ -45,12 +49,13 @@ public final class TimerItemBinding implements ViewBinding {
   @NonNull
   public final TextView textViewTotalTime;
 
-  private TimerItemBinding(@NonNull CardView rootView, @NonNull Button buttonReset,
-      @NonNull Button buttonStartStop, @NonNull LinearLayout cardViewBackground,
-      @NonNull TextView textViewCountdown, @NonNull TextView textViewPatientName,
-      @NonNull TextView textViewStatus, @NonNull TextView textViewTestName,
-      @NonNull TextView textViewTotalTime) {
+  private TimerItemBinding(@NonNull CardView rootView, @NonNull ImageButton buttonCloseTimer,
+      @NonNull Button buttonReset, @NonNull Button buttonStartStop,
+      @NonNull LinearLayout cardViewBackground, @NonNull TextView textViewCountdown,
+      @NonNull TextView textViewPatientName, @NonNull TextView textViewStatus,
+      @NonNull TextView textViewTestName, @NonNull TextView textViewTotalTime) {
     this.rootView = rootView;
+    this.buttonCloseTimer = buttonCloseTimer;
     this.buttonReset = buttonReset;
     this.buttonStartStop = buttonStartStop;
     this.cardViewBackground = cardViewBackground;
@@ -88,6 +93,12 @@ public final class TimerItemBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.button_close_timer;
+      ImageButton buttonCloseTimer = ViewBindings.findChildViewById(rootView, id);
+      if (buttonCloseTimer == null) {
+        break missingId;
+      }
+
       id = R.id.button_reset;
       Button buttonReset = ViewBindings.findChildViewById(rootView, id);
       if (buttonReset == null) {
@@ -136,9 +147,9 @@ public final class TimerItemBinding implements ViewBinding {
         break missingId;
       }
 
-      return new TimerItemBinding((CardView) rootView, buttonReset, buttonStartStop,
-          cardViewBackground, textViewCountdown, textViewPatientName, textViewStatus,
-          textViewTestName, textViewTotalTime);
+      return new TimerItemBinding((CardView) rootView, buttonCloseTimer, buttonReset,
+          buttonStartStop, cardViewBackground, textViewCountdown, textViewPatientName,
+          textViewStatus, textViewTestName, textViewTotalTime);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

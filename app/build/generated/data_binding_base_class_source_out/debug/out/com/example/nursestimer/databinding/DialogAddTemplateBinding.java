@@ -13,6 +13,7 @@ import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.nursestimer.R;
 import com.google.android.material.chip.Chip;
+import com.google.android.material.chip.ChipGroup;
 import java.lang.NullPointerException;
 import java.lang.Override;
 import java.lang.String;
@@ -22,13 +23,16 @@ public final class DialogAddTemplateBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
-  public final Button buttonCancelDialog;
-
-  @NonNull
   public final Button buttonStartTest;
 
   @NonNull
-  public final Chip chipHepatite;
+  public final ChipGroup chipGroup;
+
+  @NonNull
+  public final Chip chipHepatiteB;
+
+  @NonNull
+  public final Chip chipHepatiteC;
 
   @NonNull
   public final Chip chipHiv;
@@ -42,14 +46,15 @@ public final class DialogAddTemplateBinding implements ViewBinding {
   @NonNull
   public final EditText editTextTestName;
 
-  private DialogAddTemplateBinding(@NonNull LinearLayout rootView,
-      @NonNull Button buttonCancelDialog, @NonNull Button buttonStartTest,
-      @NonNull Chip chipHepatite, @NonNull Chip chipHiv, @NonNull Chip chipSifilis,
-      @NonNull EditText editTextDuration, @NonNull EditText editTextTestName) {
+  private DialogAddTemplateBinding(@NonNull LinearLayout rootView, @NonNull Button buttonStartTest,
+      @NonNull ChipGroup chipGroup, @NonNull Chip chipHepatiteB, @NonNull Chip chipHepatiteC,
+      @NonNull Chip chipHiv, @NonNull Chip chipSifilis, @NonNull EditText editTextDuration,
+      @NonNull EditText editTextTestName) {
     this.rootView = rootView;
-    this.buttonCancelDialog = buttonCancelDialog;
     this.buttonStartTest = buttonStartTest;
-    this.chipHepatite = chipHepatite;
+    this.chipGroup = chipGroup;
+    this.chipHepatiteB = chipHepatiteB;
+    this.chipHepatiteC = chipHepatiteC;
     this.chipHiv = chipHiv;
     this.chipSifilis = chipSifilis;
     this.editTextDuration = editTextDuration;
@@ -83,21 +88,27 @@ public final class DialogAddTemplateBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
-      id = R.id.button_cancel_dialog;
-      Button buttonCancelDialog = ViewBindings.findChildViewById(rootView, id);
-      if (buttonCancelDialog == null) {
-        break missingId;
-      }
-
       id = R.id.button_start_test;
       Button buttonStartTest = ViewBindings.findChildViewById(rootView, id);
       if (buttonStartTest == null) {
         break missingId;
       }
 
-      id = R.id.chip_hepatite;
-      Chip chipHepatite = ViewBindings.findChildViewById(rootView, id);
-      if (chipHepatite == null) {
+      id = R.id.chip_group;
+      ChipGroup chipGroup = ViewBindings.findChildViewById(rootView, id);
+      if (chipGroup == null) {
+        break missingId;
+      }
+
+      id = R.id.chip_hepatite_b;
+      Chip chipHepatiteB = ViewBindings.findChildViewById(rootView, id);
+      if (chipHepatiteB == null) {
+        break missingId;
+      }
+
+      id = R.id.chip_hepatite_c;
+      Chip chipHepatiteC = ViewBindings.findChildViewById(rootView, id);
+      if (chipHepatiteC == null) {
         break missingId;
       }
 
@@ -125,8 +136,8 @@ public final class DialogAddTemplateBinding implements ViewBinding {
         break missingId;
       }
 
-      return new DialogAddTemplateBinding((LinearLayout) rootView, buttonCancelDialog,
-          buttonStartTest, chipHepatite, chipHiv, chipSifilis, editTextDuration, editTextTestName);
+      return new DialogAddTemplateBinding((LinearLayout) rootView, buttonStartTest, chipGroup,
+          chipHepatiteB, chipHepatiteC, chipHiv, chipSifilis, editTextDuration, editTextTestName);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

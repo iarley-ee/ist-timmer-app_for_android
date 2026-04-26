@@ -8,7 +8,7 @@ import androidx.room.RoomDatabase;
 
 import com.example.nursestimer.model.TimerTemplate;
 
-@Database(entities = {TimerTemplate.class}, version = 1)
+@Database(entities = {TimerTemplate.class}, version = 1, exportSchema = false)
 public abstract class AppDatabase extends RoomDatabase {
     public abstract TimerTemplateDao timerTemplateDao();
 

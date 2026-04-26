@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="C:\Users\iarle\Downloads\apptimers222-main\apptimers222-main\app"
+    name=":app"
+    type="APP"
+    maven="apptimers222:app:unspecified"
+    agpVersion="8.13.2"
+    buildFolder="build"
+    bootClassPath="C:\Users\iarle\AppData\Local\Android\Sdk\platforms\android-34\android.jar;C:\Users\iarle\AppData\Local\Android\Sdk\build-tools\35.0.0\core-lambda-stubs.jar"
+    javaSourceLevel="1.8"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>

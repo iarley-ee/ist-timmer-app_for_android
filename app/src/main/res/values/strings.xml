@@ -1,9 +1,10 @@
 <resources>
-    <string name="app_name">Testes Rápidos IST</string>
+    <string name="app_name">IST Timer</string>
+    <string name="app_title">IST Timer</string>
     
     <!-- Telas e Títulos -->
-    <string name="title_main">Testes Rápidos IST</string>
-    <string name="title_add_test">Adicionar Novo Teste</string>
+    <string name="title_main">IST Timer</string>
+    <string name="title_add_test">Insira as informações do Paciente</string>
     
     <!-- Labels de Formulário -->
     <string name="label_patient_name">Nome de Paciente</string>
@@ -12,19 +13,20 @@
     
     <!-- Tipos de Teste -->
     <string name="test_hiv">HIV</string>
-    <string name="test_hepatite">HEPATITE</string>
+    <string name="test_hepatite_b">HEPATITE B</string>
+    <string name="test_hepatite_c">HEPATITE C</string>
     <string name="test_sifilis">SÍFILIS</string>
     
     <!-- Status -->
     <string name="status_time_expired">TEMPO ESGOTADO</string>
     <string name="status_running">EM ANDAMENTO</string>
-    <string name="status_ready">PRONTO PARA LEITURA</string>
+    <string name="status_ready">PRONTO PARA INICIAR</string>
     <string name="status_initialize">Iniciar</string>
     <string name="status_paused">Pausado</string>
     <string name="status_result">Resultado</string>
     
     <!-- Botões -->
-    <string name="button_start_test">INICIAR TESTE</string>
+    <string name="button_start_test">ADICIONAR TESTE</string>
     <string name="button_cancel">CANCELAR</string>
     <string name="button_add">ADICIONAR</string>
     <string name="button_start">Iniciar</string>
@@ -32,4 +34,30 @@
     <string name="button_reset">Resetar</string>
     <string name="button_delete">Deletar</string>
     <string name="button_add_test">+</string>
+    <string name="close_timer">Fechar timer</string>
+
+    <!-- Consentimento Inicial -->
+    <string name="consent_title">Termos de uso e privacidade</string>
+    <string name="consent_description"><![CDATA[Leia nossos termos e política de privacidade no <a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio">site oficial</a>.]]></string>
+    <string name="button_open_terms">Abrir link</string>
+    <string name="terms_url">https://sites.google.com/view/temporizadorist/in%C3%ADcio</string>
+    <string name="button_decline">Não concordo</string>
+    <string name="button_accept">Concordo</string>
+    <string name="consent_declined_message">É necessário concordar para continuar.</string>
+
+    <!-- Menu lateral -->
+    <string name="menu_inicio">Início</string>
+    <string name="menu_quem_somos">Quem somos</string>
+    <string name="menu_converse_conosco">Converse conosco</string>
+    <string name="menu_termo_privacidade">Termo de Segurança e Privacidade</string>
+    <string name="menu_mais_informacoes">Mais informações</string>
+    <string name="security_description">Para ter acesso ao termo de segurança e privacidade do aplicativo Testes Rápidos IST na íntegra, acesse o link:</string>
+    <string name="security_description_with_link"><![CDATA[Para ter acesso ao termo de segurança e privacidade do aplicativo Testes Rápidos IST na íntegra, acesse no <a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio"><b>site oficial</b></a>.]]></string>
+    <string name="security_link_text"><![CDATA[<a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio">https://sites.google.com/view/temporizadorist/in%C3%ADcio</a>]]></string>
+    <string name="contact_description">Para sanar dúvidas, enviar seu feedback e informar erros, entre em contato com:</string>
+    <string name="contact_email">sheila.milena@gmail.com</string>
+    <string name="more_info_content"><b>Fonte de Financiamento:</b>\nMinistério da Saúde\n\nVersão: 1.0\nAno: 2026</string>
+    <string name="more_info_license">Licença Creative Commons-Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional.</string>
+    <string name="quem_somos_title">Universidade Federal de Campina Grande</string>
+    <string name="quem_somos_content"><![CDATA[<br/>Docente em Enfermagem<br/>Sheila Milena Pessoa dos Santos<br/><br/>Docente em Ciência da Computação<br/>Joseana Macêdo Fechine<br/><br/>Discente em Engenharia Elétrica<br/>Iarley Casimiro da Silva<br/><br/>Discente em Ciência da Computação<br/>Diogo Medeiros<br/><br/><br/>Paraíba - Brasil]]></string>
 </resources>

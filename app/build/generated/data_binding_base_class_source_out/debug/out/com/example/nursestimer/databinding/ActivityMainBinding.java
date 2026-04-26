@@ -4,43 +4,69 @@ package com.example.nursestimer.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.LinearLayout;
+import android.widget.ScrollView;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.appcompat.widget.Toolbar;
+import androidx.drawerlayout.widget.DrawerLayout;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.nursestimer.R;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
+import com.google.android.material.navigation.NavigationView;
 import java.lang.NullPointerException;
 import java.lang.Override;
 import java.lang.String;
 
 public final class ActivityMainBinding implements ViewBinding {
   @NonNull
-  private final LinearLayout rootView;
+  private final DrawerLayout rootView;
+
+  @NonNull
+  public final DrawerLayout drawerLayout;
 
   @NonNull
   public final FloatingActionButton fabAddTimer;
 
   @NonNull
+  public final NavigationView navigationView;
+
+  @NonNull
   public final RecyclerView recyclerViewActiveTimers;
 
   @NonNull
-  public final RecyclerView recyclerViewTemplates;
+  public final ScrollView scrollInfoContent;
 
-  private ActivityMainBinding(@NonNull LinearLayout rootView,
-      @NonNull FloatingActionButton fabAddTimer, @NonNull RecyclerView recyclerViewActiveTimers,
-      @NonNull RecyclerView recyclerViewTemplates) {
+  @NonNull
+  public final TextView textInfoDescription;
+
+  @NonNull
+  public final TextView textInfoHighlight;
+
+  @NonNull
+  public final Toolbar toolbar;
+
+  private ActivityMainBinding(@NonNull DrawerLayout rootView, @NonNull DrawerLayout drawerLayout,
+      @NonNull FloatingActionButton fabAddTimer, @NonNull NavigationView navigationView,
+      @NonNull RecyclerView recyclerViewActiveTimers, @NonNull ScrollView scrollInfoContent,
+      @NonNull TextView textInfoDescription, @NonNull TextView textInfoHighlight,
+      @NonNull Toolbar toolbar) {
     this.rootView = rootView;
+    this.drawerLayout = drawerLayout;
     this.fabAddTimer = fabAddTimer;
+    this.navigationView = navigationView;
     this.recyclerViewActiveTimers = recyclerViewActiveTimers;
-    this.recyclerViewTemplates = recyclerViewTemplates;
+    this.scrollInfoContent = scrollInfoContent;
+    this.textInfoDescription = textInfoDescription;
+    this.textInfoHighlight = textInfoHighlight;
+    this.toolbar = toolbar;
   }
 
   @Override
   @NonNull
-  public LinearLayout getRoot() {
+  public DrawerLayout getRoot() {
     return rootView;
   }
 
@@ -65,9 +91,17 @@ public final class ActivityMainBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      DrawerLayout drawerLayout = (DrawerLayout) rootView;
+
       id = R.id.fab_add_timer;
       FloatingActionButton fabAddTimer = ViewBindings.findChildViewById(rootView, id);
       if (fabAddTimer == null) {
+        break missingId;
+      }
+
+      id = R.id.navigation_view;
+      NavigationView navigationView = ViewBindings.findChildViewById(rootView, id);
+      if (navigationView == null) {
         break missingId;
       }
 
@@ -77,14 +111,33 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.recyclerView_templates;
-      RecyclerView recyclerViewTemplates = ViewBindings.findChildViewById(rootView, id);
-      if (recyclerViewTemplates == null) {
+      id = R.id.scroll_info_content;
+      ScrollView scrollInfoContent = ViewBindings.findChildViewById(rootView, id);
+      if (scrollInfoContent == null) {
         break missingId;
       }
 
-      return new ActivityMainBinding((LinearLayout) rootView, fabAddTimer, recyclerViewActiveTimers,
-          recyclerViewTemplates);
+      id = R.id.text_info_description;
+      TextView textInfoDescription = ViewBindings.findChildViewById(rootView, id);
+      if (textInfoDescription == null) {
+        break missingId;
+      }
+
+      id = R.id.text_info_highlight;
+      TextView textInfoHighlight = ViewBindings.findChildViewById(rootView, id);
+      if (textInfoHighlight == null) {
+        break missingId;
+      }
+
+      id = R.id.toolbar;
+      Toolbar toolbar = ViewBindings.findChildViewById(rootView, id);
+      if (toolbar == null) {
+        break missingId;
+      }
+
+      return new ActivityMainBinding((DrawerLayout) rootView, drawerLayout, fabAddTimer,
+          navigationView, recyclerViewActiveTimers, scrollInfoContent, textInfoDescription,
+          textInfoHighlight, toolbar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/title_add_test"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textAllCaps="true"
+        android:textColor="@color/gray_dark"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Nome do Paciente -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_patient_name"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/gray_dark"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/editText_test_name"
+        style="@style/EditTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/label_patient_name"
+        android:inputType="text"
+        android:layout_marginBottom="18dp" />
+
+    <!-- Tipo de Teste -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_test_type"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/gray_dark"
+        android:layout_marginBottom="6dp" />
+
+    <!-- Chips de Tipo de Teste -->
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/chip_group"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        app:singleSelection="false"
+        app:selectionRequired="false"
+        app:singleLine="false">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_hiv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_hiv"
+            android:layout_marginEnd="8dp"
+            android:checkable="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:textAllCaps="true"
+            android:textSize="14sp"
+            android:textColor="@color/chip_text_selector"
+            app:chipBackgroundColor="@color/chip_bg_selector"
+            app:chipCornerRadius="999dp"
+            app:chipMinHeight="40dp"
+            app:chipStrokeWidth="0dp"
+            app:ensureMinTouchTargetSize="false" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_hepatite_b"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_hepatite_b"
+            android:layout_marginEnd="8dp"
+            android:checkable="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:textAllCaps="true"
+            android:textSize="14sp"
+            android:textColor="@color/chip_text_selector"
+            app:chipBackgroundColor="@color/chip_bg_selector"
+            app:chipCornerRadius="999dp"
+            app:chipMinHeight="40dp"
+            app:chipStrokeWidth="0dp"
+            app:ensureMinTouchTargetSize="false" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_hepatite_c"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_hepatite_c"
+            android:layout_marginEnd="8dp"
+            android:checkable="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:textAllCaps="true"
+            android:textSize="14sp"
+            android:textColor="@color/chip_text_selector"
+            app:chipBackgroundColor="@color/chip_bg_selector"
+            app:chipCornerRadius="999dp"
+            app:chipMinHeight="40dp"
+            app:chipStrokeWidth="0dp"
+            app:ensureMinTouchTargetSize="false" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/chip_sifilis"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/test_sifilis"
+            android:checkable="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:textAllCaps="true"
+            android:textSize="14sp"
+            android:textColor="@color/chip_text_selector"
+            app:chipBackgroundColor="@color/chip_bg_selector"
+            app:chipCornerRadius="999dp"
+            app:chipMinHeight="40dp"
+            app:chipStrokeWidth="0dp"
+            app:ensureMinTouchTargetSize="false" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Tempo de Teste -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_test_duration"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/gray_dark"
+        android:layout_marginBottom="6dp" />
+
+    <EditText
+        android:id="@+id/editText_duration"
+        style="@style/EditTextStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/label_test_duration"
+        android:inputType="number"
+        android:layout_marginBottom="24dp" />
+
+    <!-- Botões -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="end"
+        android:layout_marginTop="4dp">
+
+        <Button
+            android:id="@+id/button_start_test"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:minWidth="220dp"
+            android:minHeight="48dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp"
+            android:text="@string/button_start_test"
+            android:textAllCaps="true"
+            android:background="@drawable/primary_action_button"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:elevation="4dp" />
+    </LinearLayout>
+
+</LinearLayout>
