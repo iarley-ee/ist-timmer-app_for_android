@@ -4,6 +4,7 @@ package com.example.nursestimer.databinding;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
 import android.widget.ScrollView;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
@@ -31,6 +32,9 @@ public final class ActivityMainBinding implements ViewBinding {
   public final FloatingActionButton fabAddTimer;
 
   @NonNull
+  public final ImageView imageInfoLogo;
+
+  @NonNull
   public final NavigationView navigationView;
 
   @NonNull
@@ -49,13 +53,14 @@ public final class ActivityMainBinding implements ViewBinding {
   public final Toolbar toolbar;
 
   private ActivityMainBinding(@NonNull DrawerLayout rootView, @NonNull DrawerLayout drawerLayout,
-      @NonNull FloatingActionButton fabAddTimer, @NonNull NavigationView navigationView,
-      @NonNull RecyclerView recyclerViewActiveTimers, @NonNull ScrollView scrollInfoContent,
-      @NonNull TextView textInfoDescription, @NonNull TextView textInfoHighlight,
-      @NonNull Toolbar toolbar) {
+      @NonNull FloatingActionButton fabAddTimer, @NonNull ImageView imageInfoLogo,
+      @NonNull NavigationView navigationView, @NonNull RecyclerView recyclerViewActiveTimers,
+      @NonNull ScrollView scrollInfoContent, @NonNull TextView textInfoDescription,
+      @NonNull TextView textInfoHighlight, @NonNull Toolbar toolbar) {
     this.rootView = rootView;
     this.drawerLayout = drawerLayout;
     this.fabAddTimer = fabAddTimer;
+    this.imageInfoLogo = imageInfoLogo;
     this.navigationView = navigationView;
     this.recyclerViewActiveTimers = recyclerViewActiveTimers;
     this.scrollInfoContent = scrollInfoContent;
@@ -99,6 +104,12 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.image_info_logo;
+      ImageView imageInfoLogo = ViewBindings.findChildViewById(rootView, id);
+      if (imageInfoLogo == null) {
+        break missingId;
+      }
+
       id = R.id.navigation_view;
       NavigationView navigationView = ViewBindings.findChildViewById(rootView, id);
       if (navigationView == null) {
@@ -136,8 +147,8 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((DrawerLayout) rootView, drawerLayout, fabAddTimer,
-          navigationView, recyclerViewActiveTimers, scrollInfoContent, textInfoDescription,
-          textInfoHighlight, toolbar);
+          imageInfoLogo, navigationView, recyclerViewActiveTimers, scrollInfoContent,
+          textInfoDescription, textInfoHighlight, toolbar);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

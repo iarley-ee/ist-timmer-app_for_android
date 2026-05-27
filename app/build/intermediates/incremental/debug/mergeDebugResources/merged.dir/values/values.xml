@@ -2006,10 +2006,33 @@
     <string name="clear_text_end_icon_content_description">Clear text</string>
     <string name="close_timer">Fechar timer</string>
     <string name="consent_declined_message">É necessário concordar para continuar.</string>
-    <string name="consent_description"><![CDATA[Leia nossos termos e política de privacidade no <a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio">site oficial</a>.]]></string>
-    <string name="consent_title">Termos de uso e privacidade</string>
+    <string name="consent_description"><![CDATA[É política do IST Timer assegurar o sigilo profissional e respeitar integralmente a privacidade do usuário em relação às informações eventualmente inseridas durante o uso do aplicativo.
+
+
+O IST Timer foi projetado com foco total em privacidade. Por isso, NÃO coletamos, não armazenamos, não transmitimos e não compartilhamos nenhum dado pessoal identificável do usuário, como nome, endereço de e-mail, número de telefone, localização ou quaisquer identificadores pessoais.
+
+
+O aplicativo é uma ferramenta de contagem de tempo para apoiar a rotina de profissionais de saúde na cronometragem de Testes Rápidos (por exemplo: HIV, Hepatite B, Hepatite C e Sífilis). O usuário pode inserir um nome/identificação para organizar o temporizador (por exemplo, "Teste 1", "Sala A", "Coleta manhã"), e esse conteúdo é tratado com máximo sigilo, pois:
+• todas as informações digitadas são processadas localmente no dispositivo do usuário;
+• o aplicativo funciona sem internet (offline);
+• nenhum conteúdo inserido é enviado para servidores externos.
+
+
+Atenção: por boas práticas de privacidade e sigilo profissional, recomenda-se não inserir dados pessoais de pacientes (como nome completo, CPF, prontuário, telefone, etc.) no campo de identificação do temporizador. Quando necessário, prefira códigos internos ou abreviações não identificáveis.
+
+
+Para garantir o bom funcionamento e a estabilidade do aplicativo, o IST Timer pode utilizar componentes padrão da plataforma Android (por exemplo, serviços relacionados ao sistema e/ou à distribuição via Google Play). Dependendo das configurações do dispositivo e do ambiente do sistema, esses componentes podem coletar informações técnicas de diagnóstico (como registros de falhas/"crash logs") e dados de uso agregados e anônimos, estritamente necessários para monitorar estabilidade e desempenho e corrigir erros. Esses dados, quando coletados pela própria plataforma, não são controlados diretamente pelo IST Timer e não permitem a identificação pessoal do usuário. Para mais detalhes, consulte a Política de Privacidade do Google.
+
+
+O IST Timer declara seu compromisso em cumprir, no que couber, a Lei Geral de Proteção de Dados (LGPD), Lei nº 13.709/2018. Considerando que o aplicativo não realiza coleta, tratamento ou armazenamento de dados pessoais em servidores, nosso foco está em assegurar a segurança, a privacidade e o sigilo no ambiente de uso. Reforçamos ainda o alinhamento ao Art. 154 do Código Penal, que criminaliza a violação de segredo profissional, bem como às normas do Código de Ética dos Profissionais de Enfermagem e demais normas éticas aplicáveis, que estabelecem o dever de confidencialidade e proíbem qualquer forma de quebra de sigilo profissional.
+
+
+O IST Timer é uma ferramenta de apoio destinada exclusivamente a profissionais de saúde qualificados, como profissionais de enfermagem e outros profissionais devidamente habilitados, para uso no contexto de atendimento/rotina clínica. O aplicativo não é destinado ao público em geral, e seu uso deve respeitar protocolos institucionais, diretrizes e rotinas do serviço.
+
+v1.0]]></string>
+    <string name="consent_title">Política de Privacidade</string>
     <string name="contact_description">Para sanar dúvidas, enviar seu feedback e informar erros, entre em contato com:</string>
-    <string name="contact_email">sheila.milena@gmail.com</string>
+    <string name="contact_email"><b>sheila.milena@gmail.com</b></string>
     <string description="Screen reader announcement for when a checkbox is on error. [CHAR LIMIT=NONE]" name="error_a11y_label">
     Error: invalid
   </string>
@@ -2021,7 +2044,7 @@
     <string description="Content description for an icon that appears in the title area of a dialog" name="icon_content_description">Dialog Icon</string>
     <string name="item_view_role_description">Tab</string>
     <string name="label_patient_name">Nome de Paciente</string>
-    <string name="label_test_duration">Tempo de Teste (minutos)</string>
+    <string name="label_test_duration">Tempo</string>
     <string name="label_test_type">Tipo de Teste</string>
     <string name="m3_exceed_max_badge_text_suffix" translatable="false"><ns2:g example="Some te" id="part of a long text">%1$s</ns2:g><ns2:g example="…" id="suffix">%2$s</ns2:g></string>
     <string name="m3_ref_typeface_brand_medium" translatable="false">sans-serif-medium</string>
@@ -2067,7 +2090,7 @@
     <string name="menu_quem_somos">Quem somos</string>
     <string name="menu_termo_privacidade">Termo de Segurança e Privacidade</string>
     <string name="more_info_content"><b>Fonte de Financiamento:</b>\nMinistério da Saúde\n\nVersão: 1.0\nAno: 2026</string>
-    <string name="more_info_license">Licença Creative Commons-Atribuição-NãoComercial-CompartilhaIgual 4.0 Internacional.</string>
+    <string name="more_info_license"/>
     <string description="Content description for new notification (no number count) [CHAR_LIMIT=NONE]" name="mtrl_badge_numberless_content_description">New notification</string>
     <string name="mtrl_checkbox_button_icon_path_checked" translatable="false">M14,18.2 11.4,15.6 10,17 14,21 22,13 20.6,11.6z</string>
     <string name="mtrl_checkbox_button_icon_path_group_name" translatable="false">icon</string>
@@ -2141,7 +2164,7 @@
     <string name="path_password_eye_mask_strike_through" translatable="false">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
     <string name="path_password_eye_mask_visible" translatable="false">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
     <string name="path_password_strike_through" translatable="false">M3.27,4.27 L19.74,20.74</string>
-    <string name="quem_somos_content"><![CDATA[<br/>Docente em Enfermagem<br/>Sheila Milena Pessoa dos Santos<br/><br/>Docente em Ciência da Computação<br/>Joseana Macêdo Fechine<br/><br/>Discente em Engenharia Elétrica<br/>Iarley Casimiro da Silva<br/><br/>Discente em Ciência da Computação<br/>Diogo Medeiros<br/><br/><br/>Paraíba - Brasil]]></string>
+    <string name="quem_somos_content"><![CDATA[<br/>Sheila Milena Pessoa dos Santos<br/><b>Docente em Enfermagem</b><br/><br/>Joseana Macêdo Fechine<br/><b>Docente em Ciência da Computação</b><br/><br/>Iarley Casimiro da Silva<br/><b>Discente em Engenharia Elétrica</b><br/><br/>Diogo Medeiros<br/><b>Discente em Ciência da Computação</b><br/><br/>Paraíba - Brasil]]></string>
     <string name="quem_somos_title">Universidade Federal de Campina Grande</string>
     <string name="search_menu_title">Search</string>
     <string name="searchbar_scrolling_view_behavior" translatable="false">
@@ -2149,8 +2172,8 @@
   </string>
     <string description="Content description for the X button to clear text [CHAR_LIMIT=NONE]" name="searchview_clear_text_content_description">Clear text</string>
     <string description="Content description for the navigation button to return to the previous screen [CHAR_LIMIT=NONE]" name="searchview_navigation_content_description">Back</string>
-    <string name="security_description">Para ter acesso ao termo de segurança e privacidade do aplicativo Testes Rápidos IST na íntegra, acesse o link:</string>
-    <string name="security_description_with_link"><![CDATA[Para ter acesso ao termo de segurança e privacidade do aplicativo Testes Rápidos IST na íntegra, acesse no <a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio"><b>site oficial</b></a>.]]></string>
+    <string name="security_description">Para ter acesso ao termo de segurança e privacidade do aplicativo IST Timer na íntegra, acesse o link:</string>
+    <string name="security_description_with_link"><![CDATA[Para ter acesso ao termo de segurança e privacidade do aplicativo IST Timer na íntegra, acesse no <a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio"><b>site oficial</b></a>.]]></string>
     <string name="security_link_text"><![CDATA[<a href="https://sites.google.com/view/temporizadorist/in%C3%ADcio">https://sites.google.com/view/temporizadorist/in%C3%ADcio</a>]]></string>
     <string description="Title of the side sheet&apos;s accessibility pane that is spoken by TalkBack when the side sheet appears on screen. [CHAR_LIMIT=NONE]" name="side_sheet_accessibility_pane_title">Side Sheet</string>
     <string name="side_sheet_behavior" translatable="false">com.google.android.material.sidesheet.SideSheetBehavior</string>

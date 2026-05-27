@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.nursestimer.app-mergeDebugResources-33:/values-en/values-en.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\iarle\\Downloads\\apptimers222-main\\apptimers222-main\\app\\src\\main\\res\\values-en\\strings.xml",
+                    "from": {
+                        "startLines": "2,4,3",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "57,194,111",
+                        "endColumns": "52,399,81",
+                        "endOffsets": "105,589,188"
+                    },
+                    "to": {
+                        "startLines": "2,3,4",
+                        "startColumns": "4,4,4",
+                        "startOffsets": "55,108,508",
+                        "endColumns": "52,399,81",
+                        "endOffsets": "103,503,585"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -2956,6 +2956,7 @@ drawable abc_textfield_search_material
 drawable abc_vector_test
 drawable avd_hide_password
 drawable avd_show_password
+drawable bg_rounded_image
 drawable btn_checkbox_checked_mtrl
 drawable btn_checkbox_checked_to_unchecked_mtrl_animation
 drawable btn_checkbox_unchecked_mtrl
@@ -3063,7 +3064,9 @@ drawable notification_template_icon_low_bg
 drawable notification_tile_bg
 drawable notify_panel_notification_icon_bg
 drawable primary_action_button
+drawable quem_somos_logo
 drawable test_level_drawable
+drawable time_button_background
 drawable time_circle
 drawable tooltip_frame_dark
 drawable tooltip_frame_light
@@ -3190,7 +3193,6 @@ id chain2
 id chains
 id checkbox
 id checked
-id chip_group
 id chip_hepatite_b
 id chip_hepatite_c
 id chip_hiv
@@ -3249,12 +3251,15 @@ id dragStart
 id dragUp
 id drawer_layout
 id dropdown_menu
+id duration_container_hepatite_b
+id duration_container_hepatite_c
+id duration_container_hiv
+id duration_container_sifilis
 id easeIn
 id easeInOut
 id easeOut
 id east
 id edge
-id editText_duration
 id editText_patient_name
 id editText_test_name
 id edit_query
@@ -3305,6 +3310,7 @@ id ifRoom
 id ignore
 id ignoreRequest
 id image
+id image_info_logo
 id immediateStop
 id included
 id indeterminate
@@ -3550,6 +3556,10 @@ id textView_template_duration
 id textView_template_name
 id textView_test_name
 id textView_total_time
+id text_duration_hepatite_b
+id text_duration_hepatite_c
+id text_duration_hiv
+id text_duration_sifilis
 id text_info_description
 id text_info_highlight
 id text_input_end_icon

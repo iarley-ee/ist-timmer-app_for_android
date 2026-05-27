@@ -1,5 +1,9 @@
 [
     {
+        "merged": "com.example.nursestimer.app-release-35:/drawable_time_button_background.xml.flat",
+        "source": "com.example.nursestimer.app-main-36:/drawable/time_button_background.xml"
+    },
+    {
         "merged": "com.example.nursestimer.app-release-35:/mipmap-hdpi_ic_launcher_round.png.flat",
         "source": "com.example.nursestimer.app-main-36:/mipmap-hdpi/ic_launcher_round.png"
     },
@@ -72,6 +76,10 @@
         "source": "com.example.nursestimer.app-main-36:/color/chip_bg_selector.xml"
     },
     {
+        "merged": "com.example.nursestimer.app-release-35:/drawable_bg_rounded_image.xml.flat",
+        "source": "com.example.nursestimer.app-main-36:/drawable/bg_rounded_image.xml"
+    },
+    {
         "merged": "com.example.nursestimer.app-release-35:/drawable_chip_background.xml.flat",
         "source": "com.example.nursestimer.app-main-36:/drawable/chip_background.xml"
     },
@@ -90,6 +98,10 @@
     {
         "merged": "com.example.nursestimer.app-release-35:/layout_activity_main.xml.flat",
         "source": "com.example.nursestimer.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.nursestimer.app-release-35:/drawable_quem_somos_logo.jpg.flat",
+        "source": "com.example.nursestimer.app-main-36:/drawable/quem_somos_logo.jpg"
     },
     {
         "merged": "com.example.nursestimer.app-release-35:/drawable_time_circle.xml.flat",

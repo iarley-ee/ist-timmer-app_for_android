@@ -7,13 +7,13 @@ import android.view.ViewGroup;
 import android.widget.Button;
 import android.widget.EditText;
 import android.widget.LinearLayout;
+import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.example.nursestimer.R;
 import com.google.android.material.chip.Chip;
-import com.google.android.material.chip.ChipGroup;
 import java.lang.NullPointerException;
 import java.lang.Override;
 import java.lang.String;
@@ -24,9 +24,6 @@ public final class DialogAddTemplateBinding implements ViewBinding {
 
   @NonNull
   public final Button buttonStartTest;
-
-  @NonNull
-  public final ChipGroup chipGroup;
 
   @NonNull
   public final Chip chipHepatiteB;
@@ -41,24 +38,54 @@ public final class DialogAddTemplateBinding implements ViewBinding {
   public final Chip chipSifilis;
 
   @NonNull
-  public final EditText editTextDuration;
+  public final LinearLayout durationContainerHepatiteB;
+
+  @NonNull
+  public final LinearLayout durationContainerHepatiteC;
+
+  @NonNull
+  public final LinearLayout durationContainerHiv;
+
+  @NonNull
+  public final LinearLayout durationContainerSifilis;
 
   @NonNull
   public final EditText editTextTestName;
 
+  @NonNull
+  public final TextView textDurationHepatiteB;
+
+  @NonNull
+  public final TextView textDurationHepatiteC;
+
+  @NonNull
+  public final TextView textDurationHiv;
+
+  @NonNull
+  public final TextView textDurationSifilis;
+
   private DialogAddTemplateBinding(@NonNull LinearLayout rootView, @NonNull Button buttonStartTest,
-      @NonNull ChipGroup chipGroup, @NonNull Chip chipHepatiteB, @NonNull Chip chipHepatiteC,
-      @NonNull Chip chipHiv, @NonNull Chip chipSifilis, @NonNull EditText editTextDuration,
-      @NonNull EditText editTextTestName) {
+      @NonNull Chip chipHepatiteB, @NonNull Chip chipHepatiteC, @NonNull Chip chipHiv,
+      @NonNull Chip chipSifilis, @NonNull LinearLayout durationContainerHepatiteB,
+      @NonNull LinearLayout durationContainerHepatiteC, @NonNull LinearLayout durationContainerHiv,
+      @NonNull LinearLayout durationContainerSifilis, @NonNull EditText editTextTestName,
+      @NonNull TextView textDurationHepatiteB, @NonNull TextView textDurationHepatiteC,
+      @NonNull TextView textDurationHiv, @NonNull TextView textDurationSifilis) {
     this.rootView = rootView;
     this.buttonStartTest = buttonStartTest;
-    this.chipGroup = chipGroup;
     this.chipHepatiteB = chipHepatiteB;
     this.chipHepatiteC = chipHepatiteC;
     this.chipHiv = chipHiv;
     this.chipSifilis = chipSifilis;
-    this.editTextDuration = editTextDuration;
+    this.durationContainerHepatiteB = durationContainerHepatiteB;
+    this.durationContainerHepatiteC = durationContainerHepatiteC;
+    this.durationContainerHiv = durationContainerHiv;
+    this.durationContainerSifilis = durationContainerSifilis;
     this.editTextTestName = editTextTestName;
+    this.textDurationHepatiteB = textDurationHepatiteB;
+    this.textDurationHepatiteC = textDurationHepatiteC;
+    this.textDurationHiv = textDurationHiv;
+    this.textDurationSifilis = textDurationSifilis;
   }
 
   @Override
@@ -94,12 +121,6 @@ public final class DialogAddTemplateBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.chip_group;
-      ChipGroup chipGroup = ViewBindings.findChildViewById(rootView, id);
-      if (chipGroup == null) {
-        break missingId;
-      }
-
       id = R.id.chip_hepatite_b;
       Chip chipHepatiteB = ViewBindings.findChildViewById(rootView, id);
       if (chipHepatiteB == null) {
@@ -124,9 +145,27 @@ public final class DialogAddTemplateBinding implements ViewBinding {
         break missingId;
       }
 
-      id = R.id.editText_duration;
-      EditText editTextDuration = ViewBindings.findChildViewById(rootView, id);
-      if (editTextDuration == null) {
+      id = R.id.duration_container_hepatite_b;
+      LinearLayout durationContainerHepatiteB = ViewBindings.findChildViewById(rootView, id);
+      if (durationContainerHepatiteB == null) {
+        break missingId;
+      }
+
+      id = R.id.duration_container_hepatite_c;
+      LinearLayout durationContainerHepatiteC = ViewBindings.findChildViewById(rootView, id);
+      if (durationContainerHepatiteC == null) {
+        break missingId;
+      }
+
+      id = R.id.duration_container_hiv;
+      LinearLayout durationContainerHiv = ViewBindings.findChildViewById(rootView, id);
+      if (durationContainerHiv == null) {
+        break missingId;
+      }
+
+      id = R.id.duration_container_sifilis;
+      LinearLayout durationContainerSifilis = ViewBindings.findChildViewById(rootView, id);
+      if (durationContainerSifilis == null) {
         break missingId;
       }
 
@@ -136,8 +175,35 @@ public final class DialogAddTemplateBinding implements ViewBinding {
         break missingId;
       }
 
-      return new DialogAddTemplateBinding((LinearLayout) rootView, buttonStartTest, chipGroup,
-          chipHepatiteB, chipHepatiteC, chipHiv, chipSifilis, editTextDuration, editTextTestName);
+      id = R.id.text_duration_hepatite_b;
+      TextView textDurationHepatiteB = ViewBindings.findChildViewById(rootView, id);
+      if (textDurationHepatiteB == null) {
+        break missingId;
+      }
+
+      id = R.id.text_duration_hepatite_c;
+      TextView textDurationHepatiteC = ViewBindings.findChildViewById(rootView, id);
+      if (textDurationHepatiteC == null) {
+        break missingId;
+      }
+
+      id = R.id.text_duration_hiv;
+      TextView textDurationHiv = ViewBindings.findChildViewById(rootView, id);
+      if (textDurationHiv == null) {
+        break missingId;
+      }
+
+      id = R.id.text_duration_sifilis;
+      TextView textDurationSifilis = ViewBindings.findChildViewById(rootView, id);
+      if (textDurationSifilis == null) {
+        break missingId;
+      }
+
+      return new DialogAddTemplateBinding((LinearLayout) rootView, buttonStartTest, chipHepatiteB,
+          chipHepatiteC, chipHiv, chipSifilis, durationContainerHepatiteB,
+          durationContainerHepatiteC, durationContainerHiv, durationContainerSifilis,
+          editTextTestName, textDurationHepatiteB, textDurationHepatiteC, textDurationHiv,
+          textDurationSifilis);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

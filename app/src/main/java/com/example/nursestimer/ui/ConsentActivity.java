@@ -55,7 +55,6 @@ public class ConsentActivity extends AppCompatActivity {
 
             declineButton.setOnClickListener(v -> {
                 Log.d(TAG, "Usuário recusou os termos");
-                Toast.makeText(this, R.string.consent_declined_message, Toast.LENGTH_SHORT).show();
                 finishAffinity();
             });
 
